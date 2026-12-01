@@ -1,0 +1,20 @@
+﻿<Window x:Class="CarLogger.ModelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Model Logger" Height="100" Width="300"
+        WindowStartupLocation="CenterOwner">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Button Grid.Column="0" Content="SUV" Width="70" Height="35"
+                HorizontalAlignment="Center" VerticalAlignment="Center" Click="ButtonSUV_Click"/>
+        <Button Grid.Column="1" Content="Truck" Width="70" Height="35"
+                HorizontalAlignment="Center" VerticalAlignment="Center" Click="ButtonTruck_Click"/>
+        <Button Grid.Column="2" Content="Sedan" Width="70" Height="35"
+                HorizontalAlignment="Center" VerticalAlignment="Center" Click="ButtonSedan_Click"/>
+    </Grid>
+</Window>
